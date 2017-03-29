@@ -1,4 +1,4 @@
-## [« ZURÜCK](https://github.com/lostdesign/lss-manager-v3/wiki)
+### [« ZURÜCK](https://github.com/lostdesign/lss-manager-v3/wiki)
 
 Du kannst ihn mit folgendem Browserplugin installieren:
 
