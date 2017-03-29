@@ -2,8 +2,8 @@
 
 Hier findest du alle wichtigen Informationen über die Erweiterung.
 
-Inhalt:
-1. Home
-2. Installation
-3. [Plugins](https://github.com/lostdesign/lss-manager-v3/wiki/PLUGINS)
-4. FAQ
+1. [HOME](https://github.com/lostdesign/lss-manager-v3/wiki)
+2. [INSTALLATION](https://github.com/lostdesign/lss-manager-v3/wiki/INSTALLATION)
+3. [PLUGINS](https://github.com/lostdesign/lss-manager-v3/wiki/PLUGINS)
+4. [FAQ](https://github.com/lostdesign/lss-manager-v3/wiki/FAQ)
+5. [EIGENE PLUGINS](https://github.com/lostdesign/lss-manager-v3/wiki/EIGENEPLUGINS)
