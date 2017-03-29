@@ -1,4 +1,4 @@
-# Willkommen im LSS MANAGER Wiki!
+### Willkommen im LSS MANAGER Wiki!
 
 Hier findest du alle wichtigen Informationen über die Erweiterung.
 
