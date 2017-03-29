@@ -8,6 +8,7 @@
 * Es dürfen keine Anfragen an die Server von LSS gestellt werden
 * Du musst dein Plugin bei Fehlern Zeitnah updaten
   * Solltest du es nicht zeitnah schaffen, wird dein Plugin entfernt!
+* Du musst dein Script öffentlich hier auf Github in einem [Repository](https://github.com/new) hosten
 
 Solltest du alle Punkte oben erfüllen, kannst du uns hier erreichen:
 * @lost auf
