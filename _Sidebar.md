@@ -4,5 +4,6 @@
 3. [PLUGINS](https://github.com/lostdesign/lss-manager-v3/wiki/PLUGINS)
 4. [FAQ](https://github.com/lostdesign/lss-manager-v3/wiki/FAQ)
 5. [EIGENE PLUGINS](https://github.com/lostdesign/lss-manager-v3/wiki/EIGENEPLUGINS)
+6. [VERSIONEN](https://github.com/lostdesign/lss-manager-v3/wiki/VERSIONEN)
 
-# [Fehler melden](https://github.com/lostdesign/lss-manager-v3/issues)
+### [Fehler melden](https://github.com/lostdesign/lss-manager-v3/issues)
