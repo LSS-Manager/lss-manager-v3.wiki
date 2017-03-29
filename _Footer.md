@@ -1,1 +1,1 @@
-### [« ZURÜCK](https://github.com/lostdesign/lss-manager-v3/wiki)
+made by: lost | northdegree | mausmajor | chaoskai
