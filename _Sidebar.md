@@ -1,5 +1,5 @@
 # SEITEN:
-1. HOME
+1. [HOME](https://github.com/lostdesign/lss-manager-v3/wiki)
 2. INSTALLATION
 3. [PLUGINS](https://github.com/lostdesign/lss-manager-v3/wiki/PLUGINS)
 4. FAQ
