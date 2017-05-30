@@ -25,8 +25,3 @@ Solltest du alle Punkte oben erfüllen, kannst du uns hier erreichen:
   * [leitstellenspiel game](https://www.leitstellenspiel.de/profile/201213)
   * [leitstellenspiel forum](https://forum.leitstellenspiel.de/index.php/User/6184-Mausmajor/)
   * [github](https://github.com/Mausmajor)
-
-* @ChaosKai93
-  * [leitstellenspiel game](https://www.leitstellenspiel.de/profile/32912)
-  * [leitstellenspiel forum](https://forum.leitstellenspiel.de/index.php/User/2213-ChaosKai93/)
-  * [github](https://github.com/ChaosKai)
