@@ -8,7 +8,7 @@ Selbst verständlich ist er das!
 Aktuell nicht.
 
 #### Kann ich mitmachen?
-Zum jetzigen Zeitpunkt nicht, du darfst aber gerne selbst Plugins schreiben.
+Zum jetzigen Zeitpunkt nicht, du kannst aber gerne Plugins schreiben.
 
 #### Wie melde ich Fehler?
 Am besten öffnest du hier in Github ein neues "ISSUE" oder schreibst im Forum einen Beitrag. Bitte nutze folgende Vorlage:
