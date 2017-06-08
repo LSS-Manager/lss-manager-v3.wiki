@@ -6,9 +6,4 @@ Du kannst ihn mit folgendem Browserplugin installieren:
 
 Danach klickst du auf diesen Link:
 
-Browser|Auto Updater
-----|----
-Chrome|noch nicht veröffentlicht
-Firefox|noch nicht veröffentlicht
-Safari|noch nicht veröffentlicht
-Opera|noch nicht veröffentlicht
+[» HIER KLICKEN «](https://github.com/LSS-Manager/lss-manager-v3/raw/master/lssm-v3.user.js)
