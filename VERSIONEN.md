@@ -14,16 +14,15 @@
 - alpha 0.2
   - [x] Grund Design vom LSS auf den LSS Manager abstimmen
   - [x] Lightboxen entfernt
-  - [ ] 'x' Button der ehemaligen Lightboxen nach innen verschieben
-  - [ ] LSS Manager auf einzelne Module reduzieren
-  - [ ] extrahierte Module testen
-  - [ ] ...
+  - [x] 'x' Button der ehemaligen Lightboxen nach innen verschieben
+  - [x] LSS Manager auf einzelne Module reduzieren
+  - [x] extrahierte Module testen
 
 - alpha 0.3
-  - [ ] alle Module für den Release fertig
-  - [ ] ...
+  - [x] alle Module für den Release fertig
 
-...
+- beta 3.0
 
-- beta 0.1
-  - tba » ende Mai
+- beta 3.1
+
+- beta 3.2
