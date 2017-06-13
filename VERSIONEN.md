@@ -1,8 +1,8 @@
 
 # Versionen 
-> Public Beta » ende Mai
+> Public Beta » Anfang Juni
 >
-> aktuellste Version: alpha 0.2
+> aktuellste Version: beta 3.2.2
 
 - alpha 0.1
   - [x] Struktur der Erweiterung festlegen
