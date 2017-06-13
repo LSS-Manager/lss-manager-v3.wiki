@@ -5,11 +5,6 @@ Hier ist die Auflistung aller Plugins:
 
 Mit diesem Plugin kannst du die Einsätze einklappen, um dir einen besseren Überblick zu gewähren und um etwas Platz zu sparen. Hierzu musst du einfach nur auf den grünen *hide* Button klicken. Ebenso werden dir die Patienten, die am Einsatz vor Ort sind, neben diesem Button angezeigt.
 
-### Tableau
-![](https://forum.leitstellenspiel.de/index.php/Attachment/13051-tableau-png/)
-
-Das Tableau ermöglicht dir eine übersichtliche Status Anzeige deiner Fahrzeuge die du selbst in Gruppen (einem Grid) unterteilen kannst.
-
 ### Redesign
 ![](https://i.imgur.com/LzeWH6X.png)
 
