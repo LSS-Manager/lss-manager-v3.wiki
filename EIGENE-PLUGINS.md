@@ -25,3 +25,11 @@ Solltest du alle Punkte oben erfüllen, kannst du uns hier erreichen:
   * [leitstellenspiel game](https://www.leitstellenspiel.de/profile/201213)
   * [leitstellenspiel forum](https://forum.leitstellenspiel.de/index.php/User/6184-Mausmajor/)
   * [github](https://github.com/Mausmajor)
+* @MrWeezle
+  * [leitstellenspiel game](https://www.leitstellenspiel.de/profile/68747)
+  * [leitstellenspiel forum](https://forum.leitstellenspiel.de/index.php/User/7691-MrWeezle/)
+  * [github](https://github.com/MrWeezle)
+* @SanniHameln
+  * [leitstellenspiel game](https://www.leitstellenspiel.de/profile/675)
+  * [leitstellenspiel forum](https://forum.leitstellenspiel.de/index.php/User/98-SanniHameln/)
+  * [github](https://github.com/suchty112)
