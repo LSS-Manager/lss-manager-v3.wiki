@@ -94,3 +94,4 @@
   - FIX: Refactoring Missionkeywords
   - NEW: AAO-Klick-Zähler
   - FIX: Refactoring Einsatzhelfer
+  - REMOVE: CoinConfirm
