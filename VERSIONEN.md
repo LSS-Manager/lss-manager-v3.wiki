@@ -83,7 +83,7 @@
   - NEW: SumDailyMissions
   - NEW: CoinConfirm
 
-- beta 3.2.5 (Coming soon)
+- beta 3.3.0 (Coming soon)
   - NEW: Releasenotes Plugin
   - NEW: Vonginator Plugin
   - FIX : Bugfix im Modul FMS5inMap
@@ -95,3 +95,5 @@
   - NEW: AAO-Klick-Zähler
   - FIX: Refactoring Einsatzhelfer
   - REMOVE: CoinConfirm
+  - NEW: Maßgeschneiderte Tabs bei der Alarmierung
+  - NEW: AAO-Dauer
