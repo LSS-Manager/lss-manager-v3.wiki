@@ -1,7 +1,7 @@
 
 # Versionen 
 >
-> aktuellste Version: beta 3.2.4
+> aktuellste Version: beta 3.3.0
 
 - alpha 0.1
   - [x] Struktur der Erweiterung festlegen
@@ -83,7 +83,7 @@
   - NEW: SumDailyMissions
   - NEW: CoinConfirm
 
-- beta 3.3.0 (Coming soon)
+- beta 3.3.0 
   - NEW: Releasenotes Plugin
   - NEW: Vonginator Plugin
   - FIX : Bugfix im Modul FMS5inMap
