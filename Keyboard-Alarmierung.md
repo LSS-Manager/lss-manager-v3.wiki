@@ -12,7 +12,9 @@ Zum Krankenhaus 1-5 fahren<br>
 Schaltet um zwischen mit Sonderrechten oder ohne zu fahren. (Prio 1 or 2)<br>
 **6.** R<br>
 Zurück zum Einsatz<br>
-**7.** F<br>
+**7.** Y<br>
+Zurück zur Missionenliste<br>
+**8.** F<br>
 Suchfeld deaktvieren seitens LSSM (???)<br>
-**8.** Numpad + u. + <br>
+**9.** Numpad + u. + <br>
 Fahrzeuge nachladen
