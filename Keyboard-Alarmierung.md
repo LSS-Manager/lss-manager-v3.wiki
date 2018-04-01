@@ -6,8 +6,8 @@ Zur nächsten Mission<br>
 Zur Letzten Mission<br>
 **3.** Q<br>
 Sprechwunsch bearbeiten<br>
-**4.** 1-5<br>
-Zum Krankenhaus 1-5 fahren<br>
+**4.** 1-5  (Nur EIGENE Krankenhäuser)<br>
+Zum Krankenhaus 1-5 fahren <br>
 **5.** P (Aktuell nur Meldkamerspel)<br>
 Schaltet um zwischen mit Sonderrechten oder ohne zu fahren. (Prio 1 or 2)<br>
 **6.** R<br>
