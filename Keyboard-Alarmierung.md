@@ -16,5 +16,7 @@ Zurück zum Einsatz<br>
 Zurück zur Missionenliste<br>
 **8.** F<br>
 Suchfeld deaktvieren seitens LSSM (???)<br>
+**9.** Numpad 1-5 <br>
+Wählt Auto 1-5 aus <br>
 **9.** Numpad + u. + <br>
 Fahrzeuge nachladen
