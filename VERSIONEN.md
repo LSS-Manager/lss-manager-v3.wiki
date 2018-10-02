@@ -97,3 +97,6 @@
   - REMOVE: CoinConfirm
   - NEW: Maßgeschneiderte Tabs bei der Alarmierung
   - NEW: AAO-Dauer
+
+- beta 3.31
+  - NEW: Creditserweiterung
