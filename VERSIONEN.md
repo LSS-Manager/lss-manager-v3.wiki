@@ -1,7 +1,7 @@
 
 # Versionen 
 >
-> aktuellste Version: beta 3.3.0
+> aktuellste Version: beta 3.3.1
 
 - alpha 0.1
   - [x] Struktur der Erweiterung festlegen
@@ -98,5 +98,14 @@
   - NEW: Maßgeschneiderte Tabs bei der Alarmierung
   - NEW: AAO-Dauer
 
-- beta 3.31
-  - NEW: Creditserweiterung
+- beta 3.3.1
+  - NEW: Credit expansion
+  - NEW: User-ID in Navbar
+  - NEW: ShowChatbuttonAbove
+  - NEW: shownotTransportPatientButtonAbove
+  - NEW: Overview-Extension
+  - NEW: Alliance-Extension
+  - NEW: Marked Events
+  - FIX: Some fixxes due to Sebastian's new features
+  - CHANGED: RenameFZ Some new features
+  - MapKit is still not supported. Sorry
