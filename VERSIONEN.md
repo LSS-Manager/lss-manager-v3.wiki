@@ -1,7 +1,7 @@
 
 # Versionen 
 >
-> aktuellste Version: beta 3.3.1
+> aktuellste Version: Stable 3.3.3
 
 - alpha 0.1
   - [x] Struktur der Erweiterung festlegen
@@ -109,3 +109,9 @@
   - FIX: Some fixxes due to Sebastian's new features
   - CHANGED: RenameFZ Some new features
   - MapKit is still not supported. Sorry
+
+- Stable 3.3.3
+  - FIX: Alliance-Extension
+  - MapKit is non supported by us. Sry
+  - FIX: Some fixxes from Sebastians Features
+  - REMOVE: AAO-Time
