@@ -61,6 +61,23 @@ Net als bij de aliassen van voertuigtypen kunt u in de instellingen ook een alia
     {stationAlias}
 
 ***
+    {dispatch}
+
+Mittels dieser Variable ermöglichen wir dir den Namen der Leitstelle, in der du dich gerade befindest, einzufügen. 
+
+This variable allows you to insert the name of the dispatch center that you are currently in. 
+
+Met deze variabele kunt u de naam van het meldkamer invoeren waarin u zich momenteel bevindt.
+***
+Analog zu Aliasen der Gebäude-Aliasen, kannst du auch für jede Leitstelle ein Alias in den Einstellungen angeben und hierüber dem neuen Namen des Fahrzeuges hinzuzufügen:
+
+Similar to aliases of buildings, you can also specify an alias for each dispatchcenter in the settings and add it to the new name of the vehicle:
+
+Net als bij de aliassen van gebouwen kunt u in de instellingen ook een alias voor elk meldkamer opgeven en aan de nieuwe naam van het voertuig toevoegen:
+
+    {dispatchAlias}
+
+***
 
 Auch eine Nummerierung nach Typ pro Wache ist in arabischen Ziffern über die Variable
 
@@ -82,8 +99,8 @@ in Romeinse notatie.
 
 ***
 
-Nun gibt es auch den ein oder anderen, der gerne die Nummerierung bei einer anderen Zahl starten lassen will. das ist euch auch ermöglicht über den Number-Input. Einmal mit der Maus über das Fragezeichen fahren gibt euch die Möglichkeit, eine kleine Beschreibung zu dieser Funktion zu lesen.
+Nun gibt es auch den ein oder anderen, der gerne die Nummerierung bei einer anderen Zahl starten lassen will. Das ist euch auch über den Zahlen-Input ermöglicht. Einmal mit der Maus über das Fragezeichen fahren gibt euch die Möglichkeit, eine kleine Beschreibung zu dieser Funktion zu lesen.
 
-Now there is also one or the other who would like to start the numbering with another number. this is also possible via the number input. Once with the mouse over the question mark gives you the possibility to read a small description to this function.
+Now there is also one or the other who would like to start the numbering with another number. This is also possible via the number input. Once with the mouse over the question mark gives you the possibility to read a small description to this function.
 
 Nu is er ook een of de ander die de nummering met een ander nummer wil starten. Dit is ook mogelijk via de nummeringang. Eenmaal met de muis over het vraagteken geeft u de mogelijkheid om een kleine beschrijving van deze functie te lezen.
