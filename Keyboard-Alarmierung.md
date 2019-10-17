@@ -1,10 +1,10 @@
 Aktuell benutzen wir Folgende Tasten im Script Keyboard-Alarmierung:
 
-**1.** D <br>
+**1.** D  **ÜBERNOMMEN INS SPIEL**<br>
 Zur nächsten Mission<br>
-**2.** A<br>
+**2.** A  **ÜBERNOMMEN INS SPIEL**<br>
 Zur Letzten Mission<br>
-**3.** Q<br>
+**3.** Q  **ÜBERNOMMEN INS SPIEL**<br>
 Sprechwunsch bearbeiten<br>
 **4.** 1-5  (Nur EIGENE Krankenhäuser)<br>
 Zum Krankenhaus 1-5 fahren <br>
