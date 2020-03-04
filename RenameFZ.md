@@ -83,7 +83,7 @@ Auch eine Nummerierung nach Typ pro Wache ist in arabischen Ziffern über die Va
 
 A numbering by type per Station is also possible in Arabic numerals via the variable
 
-Een nummering per type per gebouide is ook mogelijk in Arabische cijfers via de variabele
+Een nummering per type per gebouw is ook mogelijk in Arabische cijfers via de variabele
 
     {number}
 
